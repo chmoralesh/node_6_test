@@ -49,10 +49,6 @@ describe("Requerimiento 3: POST /cafes", () => {
 // 4 PUT
 
 describe("Requerimiento 4: Put /cafes/:id", () => {
-  //   const newCafe = {
-  //     id: 7,
-  //     nombre: "Te",
-  //   };
   it("code 400 si intentas actualizar un café enviando un id en los parámetros que sea diferente al id dentro del payload", async () => {
     const updatedCafe = { id: 7, nombre: "inventado" };
     const responsePut = await request(app).put("/cafes/3").send(updatedCafe);
